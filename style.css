@@ -1,0 +1,109 @@
+
+
+.container-grid{
+    display: grid;
+    grid-template-columns: 1fr 3fr 1fr;
+    grid-template-rows: 1fr 3fr 1fr;
+    column-gap: 20px;
+    row-gap: 10px;
+}
+
+.bg-red{
+    background-color: red;
+}
+
+.bg-yellow{
+    background-color: yellow;
+}
+
+.bg-blue{
+    background-color: blue
+}
+
+.bg-orange{
+    background-color: orange;
+}
+
+.container-grid-2{
+    margin-top: 20px;
+    border: 1px solid black;
+    border-radius: 10px;
+    display: grid;
+    grid-template-areas: "pertama kedua" "pertama kedua" "pertama ketiga" "pertama keempat";
+}
+
+.pertama{
+    grid-area: pertama;
+    margin: 5px;
+    border-radius: 10px;
+}
+
+.kedua{
+    grid-area: kedua;
+    margin: 5px;
+    border-radius: 10px;
+}
+
+.ketiga{
+    grid-area: ketiga;
+    margin: 5px;
+    border-radius: 10px;
+}
+
+.keempat{
+    grid-area: keempat;
+    margin: 5px;
+    border-radius: 10px;
+}
+
+.container-grid-3{
+    margin-top: 20px;
+    border: 1px solid black;
+    border-radius: 10px;
+    display: grid;
+    grid-template-areas: "utama dua" "utama tiga";
+}
+
+.utama{
+    grid-area: utama;
+    margin: 5px;
+    border-radius: 10px;
+}
+
+.dua{
+    grid-area: dua;
+    margin: 5px;
+    border-radius: 10px;
+}
+
+.tiga{
+    grid-area: tiga;
+    margin: 5px;
+    border-radius: 10px;
+}
+
+.container-grid-4{
+    margin-top: 20px;
+    border: 1px solid black;
+    border-radius: 10px;
+    display: grid; 
+    grid-template-areas: "dua utama " "tiga utama";
+}
+
+.tama{
+    grid-area: utama;
+    margin: 3px;
+    border-radius: 10px;
+}
+
+.ua{
+    grid-area: dua;
+    margin: 3px;
+    border-radius: 10px;
+}
+
+.iga{
+    grid-area: tiga;
+    margin: 3px;
+    border-radius: 10px;
+}
